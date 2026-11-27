@@ -1,0 +1,94 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.quiz-box {
+  background: white;
+  width: 90%;
+  max-width: 500px;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h1 {
+  color: #764ba2;
+  margin-bottom: 10px;
+}
+
+#score {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+}
+
+#question {
+  margin-bottom: 20px;
+  font-size: 20px;
+  color: #222;
+}
+
+button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 8px;
+  background: #764ba2;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: #5d3a85;
+}
+
+/* Options (4 jawab) */
+.option {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  color: #333;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option:hover {
+  background: #eee;
+  color: #333;
+}
+
+/* Sahi jawab */
+.option.correct {
+  background: #4caf50;
+  color: white;
+  border-color: #4caf50;
+}
+
+/* Galat jawab */
+.option.wrong {
+  background: #f44336;
+  color: white;
+  border-color: #f44336;
+}
+
+.hidden {
+  display: none;
+}
